@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.papixel.balconybandit",
+      "sha256_cert_fingerprints": [
+        "41:3C:06:68:73:17:50:E2:92:8B:01:CE:BD:5B:C8:DC:A5:20:0E:08:74:73:10:4F:00:2D:9E:AD:8C:BC:CB:A1",
+        "36:8E:5B:69:C2:28:D0:8E:C5:3C:26:D0:09:C8:D8:72:C5:92:2E:CB:73:87:2B:BD:72:D9:04:25:F9:E1:89:6B",
+        "F5:61:51:34:D9:F5:D4:C8:B9:F3:18:17:8E:A5:67:2B:82:67:7B:24:2E:85:C3:15:BE:CA:59:C8:43:E1:17:7F"
+      ]
+    }
+  }
+]
